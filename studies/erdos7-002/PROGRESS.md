@@ -128,3 +128,46 @@ simultaneously in every old fiber. An exact assignment must work for
 every finite choice of exponent heights. A further test uses ordinary
 uniform measure on the entire cell to bound the loss for arbitrary
 projections and the full nine-prime divisor inventory.
+
+The eight labels for each old exponent pattern attain the counting upper
+bound in every fiber simultaneously. With $M=\prod_i(1+j_i)$, exactly
+the histories with $M\ge4$ can be fully blocked, for every finite terminal
+height. At the six fixed auxiliary caps and earlier heights at least three,
+this alone costs $218469975967627656/2232756729483655375$ in 135-cell
+units. The fixed reserve falls short by $0.085355093638\ldots$ even after
+optimizing the terminal cap. For a real mixed-deletion benchmark using
+$1\bmod77$, the maximum fully blocked fraction is $1945/22656$
+of 4,485,888 surviving old histories. [Proof](prime29/PROOF.md)
+
+The attempt to repair the fixed-law comparison using shared terminal
+labels alone fails. A second failed shortcut replaces joint old matches
+by independent marginals. An explicit correlated history law gives
+$1/3$ in place of the resulting $473/729$. With arbitrary earlier
+projections and all nine-prime divisors, a separate ordinary Haar bound
+is positive on this cell if its old survivor fraction exceeds
+$348359/819200$. The old comparison neither establishes that inequality
+nor determines the live mass of the saturated profiles.
+
+The upstream diagnostic rebuilt all 16 reference reports byte-for-byte.
+The new checker verified the 34 palettes on 4,096 profiles and eight
+rejected controls, and counted ordinary congruences in two terminal
+heights. The certificate and new replay SHA-256 digests are
+`12c53522a3602b88f1e0d6f68cd00dc09931bfde0202410a34dd9b97689b42cb`
+and `74f488269fb06436cc3958cb6b731d63d0c55fcae12190a63d393d46b0185165`.
+The earlier study-002 overlap and lifting replays reproduced their
+tracked JSON byte-for-byte. [New replay](prime29/replay.json) ·
+[Source replay](prime29/source_replay.json) · [Review](REVIEW.md#stage-29-review)
+
+The remaining research step is to propagate the joint first- and
+third-prefix matches through the earlier mixed deletions, with the same
+kernel and absolute-mass units used to pay the earlier charges. The
+moduli 33, 55, 99 and 165 at prime 11 are a concrete place to try this.
+The upstream author also proposes those projections. The present
+experiment does not give a lower bound on the number of primes in a cover.
+
+Next executable command from the repository root to replay the obstruction
+and confirm the actual mixed-deletion benchmark
+
+```sh
+python3 -I studies/erdos7-002/prime29/replay.py
+```

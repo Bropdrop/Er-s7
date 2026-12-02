@@ -130,6 +130,20 @@ $8593/101376$ of its mass using one set of new congruences. The reverse
 minimax example ranges over probability laws on the entire unit box.
 Additional exclusions from actual old classes can restrict that set of laws.
 
+For a fixed root vector and an actual live law there is an exact quantity
+to propagate. Write $I_{ik}=\mathbf1_{j_i\ge k}$, setting $I_{i3}=0$
+when $h_i<3$. The largest completely blocked mass for these roots is
+
+$$
+ 1-\mathbb E_\nu\!\left[\prod_i(1-I_{i1})
+       +\sum_i (I_{i1}-I_{i3})\prod_{k\ne i}(1-I_{k1})\right].
+$$
+
+This formula uses joint probabilities. For example give the old
+unit-digit vectors $(1,\ldots,1)$ and $(2,\ldots,2)$ probabilities
+$1/3$ and $2/3$ at height one. With all roots 1, the saturated mass is
+$1/3$. Making the same six marginals independent would give $473/729$.
+
 For ordinary uniform old coordinates on $A$, write $r_m=\Pr(M_z=m)$.
 The exact minimum ordinary density of uncovered lifts **for the aligned
 inventory alone**, conditional on $A$, is
@@ -145,6 +159,43 @@ Increasing any height can only add compatible cylinders under this
 construction, so this limit is the uniform infimum for (2). An old
 deletion or a modulus outside the aligned inventory requires its own
 accounting.
+
+### A finite family with a genuine old mixed deletion
+
+Here all six later old primes have height one. Use the old classes
+$0\bmod p$ at each old prime, $1\bmod9$, $4\bmod27$, and $1\bmod77$.
+On $A$ the 3- and 5-classes miss. The old survivors have six unit digits
+with exactly the pair $(1,1)$ forbidden at $(7,11)$. There are
+$(6\cdot10-1)12\cdot16\cdot18\cdot22=4{,}485{,}888$ surviving histories.
+They carry the ordinary conditional uniform law on this finite set.
+
+For unit roots let $k$ count how many of the two roots at 7 and 11 are
+1. To count matching digits before the mixed deletion use
+$\prod_i(p_i-2+T)$. To remove the forbidden pair subtract
+$T^k\prod_{p\in\{13,17,19,23\}}(p-2+T)$. The constant and linear terms count 0 and 1
+matches. Every higher coefficient corresponds to a fully blocked fiber
+in Theorem 1.
+
+| $k$ | No match | One match | At least two matches |
+|---:|---:|---:|---:|
+| 0 | 2,591,820 | 1,508,958 | 385,110 |
+| 1 | 2,650,725 | 1,465,605 | 369,558 |
+| 2 | 2,650,725 | 1,524,510 | 310,653 |
+
+Thus one set of actual 29-ending congruences fully blocks exactly
+$385110/4485888=1945/22656$ of the old survivors in the worst case.
+For the ordinary uncovered fraction, $k=0$ is again worst for all $H$.
+Indeed the pre-deletion coverage is root-independent and the coverage
+on the removed pair increases with $k$ pointwise for any remaining
+four digits, by Theorem 1. Roots at zero can only decrease compatibility.
+Writing $N_0,N_1$ for the first two counts in row zero, the exact minimum
+fraction of lifts remaining **among old survivors** is
+$(N_0(1-8t_H)+N_1(1-16t_H))/4485888$. At $H=1$ this is $373963/657024$.
+Relative to the entire anchor cell it is $6731334/19605131$, since
+the cell initially has $\prod_i p_i=7436429$ old histories. The infimum
+over all $H$ among old survivors is $88313/158592$. This benchmark uses
+the stated old family and the aligned new inventory. It does not identify
+the live law in A1.
 
 ## 3. Reproducing the A1 comparison
 
@@ -172,16 +223,25 @@ a different terminal calculation.
 ## 4. Exact terminal loss with the preceding auxiliary law fixed
 
 Define a one-cell experiment. Keep $w$, $C_i$, and the six charges fixed.
-Truncate each run at $h_i$. For a concrete version fix unit roots, give
-their first digit probability $C_i/p_i$, distribute the remaining mass
-over the other unit first digits, and choose subsequent digits uniformly
-and independently. Take the product over $i$. With these designated
-roots the actual old coordinates have the prescribed run law. Allow all
-terminal residue choices of Section 1 and optimize the terminal kernel.
-The earlier live histories of a covering proof have a different,
-family-dependent law. The paper's domination for increasing convex costs
-does not authorize substituting this product law into a nonconvex
-saturation indicator.
+Truncate each run at $h_i$. The auxiliary distribution has a concrete
+realization respecting the old coordinate caps and pure exclusions.
+At each $p=p_i$ fix the unit root 1 and the pure $p$-class zero. For
+every higher pure depth use a cylinder with first digit 2, intermediate
+digits $p-1$ and last digit zero (digits read least significant first).
+These pure cylinders are disjoint, of total Haar mass
+$\alpha=\sum_{k=1}^{h_i}p^{-k}\le1/(p-1)$. Put density $C_i$ on first
+digit 1, zero on the pure union, and constant density
+$(1-C_i/p)/(1-\alpha-1/p)$ on the rest. The denominator is positive.
+The constant lies in $[0,C_i]$ since $C_i\le p$ and
+$C_i(1-\alpha)\ge C_i(p-2)/(p-1)\ge1$.
+The density integrates to one and the run tail is exactly $C_i/p^k$ for
+$1\le k\le h_i$. Take the product of these six laws, with the six
+distinguished roots defining the aligned inventory. Allow all terminal
+residue choices of Section 1 and optimize the terminal kernel. Earlier
+mixed deletions and the particular A1 kernels would impose additional
+constraints. The paper's domination for increasing convex costs does
+not authorize substituting this product law into a nonconvex saturation
+indicator.
 
 If $h$ is the union fraction (pure and mixed) in a fiber, and a normalized
 kernel has density at most $K$ relative to uniform new digits, vanishing
@@ -249,8 +309,9 @@ $$
  \tag{4}
 $$
 
-**Proof.** For each $a$, the eight moduli $29^a g$, $g\mid135$, contribute
-at most $b$ across all depths together, pointwise on $A$. For every
+**Proof.** There are eight moduli $29^a g$, $g\mid135$, at each $a$.
+Their combined contribution across all depths is at most $b$
+pointwise on $A$. For every
 other class let its cost be $29^{-a}$ times its old compatibility
 indicator. Write $W$ for the sum of these other costs. An old anchor
 prefix of depth $j$ at 3 has probability at most

@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "certificate_sha256": "12c53522a3602b88f1e0d6f68cd00dc09931bfde0202410a34dd9b97689b42cb",
+  "source_receipt_sha256": "308f1ba808cd3374c2042a1e1a513a11134356f64352f02e61844eff63c79b22",
+  "regenerated_certificate_identical": true,
+  "independent_checks": {
+    "profiles": {
+      "palette_rows": 34,
+      "assigned_row_entries": 272,
+      "low_profiles": 13,
+      "full_profiles": 4083
+    },
+    "arithmetic": {
+      "claims": {
+        "aligned_haar_uncovered_infimum": "147686667732400296960/261696950749320279193",
+        "auxiliary_h1": "100241497/557732175",
+        "auxiliary_h3": "81926240987860371/446551345896731075",
+        "full_inventory_haar_upper": "348359/819200",
+        "haar_h1": "531917/7436429",
+        "haar_h3": "2792844945798285919/37385278678474325599",
+        "units_h1": "8593/101376",
+        "units_h3": "126002492896465/1427588765611008",
+        "weighted_auxiliary_h3": "218469975967627656/2232756729483655375"
+      },
+      "finite_pure_avoiding_capped_laws": 18,
+      "source_remaining_135_units": "2189304227487669146491301078804428468553813254632333497650411205723/175248841951859928792911868258613691828258277054915881313300000000000",
+      "original_hinge_minimum": "2180671/9302400",
+      "one_cell_deficit_135_units": "55390886008646416575891775489172449575589753942257174532693973705207731/648946461747737316320152648161646500840040399934353508503149900000000000",
+      "deficit_divided_by_135": "55390886008646416575891775489172449575589753942257174532693973705207731/87607772335944537703220607501822277613405453991137723647925236500000000000"
+    },
+    "direct_integer_slice": {
+      "1": {
+        "classes": 32,
+        "old_histories": 77,
+        "lifts_tested": 2233,
+        "blocked_counts": {
+          "8": 60,
+          "16": 16,
+          "29": 1
+        }
+      },
+      "2": {
+        "classes": 64,
+        "old_histories": 77,
+        "lifts_tested": 64757,
+        "blocked_counts": {
+          "240": 60,
+          "480": 16,
+          "841": 1
+        }
+      }
+    },
+    "correlated_histories": {
+      "root_vectors": 64,
+      "average_saturated": "57/64",
+      "largest_saturated": "1",
+      "all_ones_root": "1/3",
+      "independent_product_of_same_marginals": "473/729"
+    },
+    "actual_mixed77": {
+      "live_old_histories": 4485888,
+      "counts_by_matching_77_roots": {
+        "0": [
+          2591820,
+          1508958,
+          385110
+        ],
+        "1": [
+          2650725,
+          1465605,
+          369558
+        ],
+        "2": [
+          2650725,
+          1524510,
+          310653
+        ]
+      },
+      "maximum_saturated": "1945/22656",
+      "minimum_live_uncovered_height_one": "373963/657024",
+      "height_one_uncovered_relative_to_cell": "6731334/19605131",
+      "infimum_live_uncovered_all_heights": "88313/158592"
+    },
+    "arbitrary_projections": {
+      "old_period": 14175,
+      "terminal_height": 2,
+      "old_cell_size": 105,
+      "old_survivors": 55,
+      "fully_blocked": 0,
+      "good_lifts_from_survivors": 33086,
+      "total_cell_lifts": 88305,
+      "expected_nonbase_cost": "608/5887",
+      "density_lower": "4787/17661"
+    }
+  },
+  "rejected_controls": {
+    "repeated digit": "invalid palette",
+    "overlap at low load": "collision at low load",
+    "missing digit at threshold": "uncovered digit in a saturated profile",
+    "cross-depth collision": "nested collision with continuation digit",
+    "missing anchor modulus": "anchor divisor inventory",
+    "default mixed zero class": "mixed class has a zero digit",
+    "false auxiliary loss": "wrong quantitative claim",
+    "altered source reserve margin": "source margin"
+  },
+  "accepted_permutation_of_two_mixed_labels": true
+}

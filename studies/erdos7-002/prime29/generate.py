@@ -26,8 +26,8 @@ def cover_missing(used):
 
 
 def make_palettes():
-    difference_set = (0, 1, 2, 3, 6, 8, 12, 15)
-    singles = [sorted(8 + (d + i) % 20 for d in difference_set) for i in range(6)]
+    offsets = (0, 1, 2, 3, 6, 8, 12, 15)
+    singles = [sorted(8 + (d + i) % 20 for d in offsets) for i in range(6)]
     out = {profile(): BASE}
     for i, single in enumerate(singles):
         used = set(BASE + single)
@@ -47,8 +47,10 @@ def small_multipliers(first_digit_masses, heights):
     third = [a / p**2 if h >= 3 else 0
              for a, p, h in zip(first_digit_masses, PRIMES, heights)]
     none = prod(zeros)
+
     def single(tail, next_tail):
         return none * sum((a - b) / z for a, b, z in zip(tail, next_tail, zeros))
+
     return none, single(first_digit_masses, second), single(second, third)
 
 

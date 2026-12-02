@@ -1,0 +1,14 @@
+{
+  "schema": "research_checkpoint_import_v1",
+  "import_date": "2026-12-02",
+  "destination_repository": "Bropdrop/Er-s7",
+  "source_repository": "Bropdrop/AI-Discovery",
+  "source_branch_at_creation": "research/erdos7-001",
+  "source_commit": "e270cf6cf1d8c09daf014146f9306370e17b9075",
+  "source_path": "studies/erdos7-001",
+  "destination_path": "studies/erdos7-001",
+  "imported_files_including_manifest": 30,
+  "source_manifest_sha256": "6868ec438b241b8333fe72011d998eb30e4e9981cd5beafc021328e5d4e4ec03",
+  "import_policy": "Preserve every source file byte-for-byte; keep new research in a separate study.",
+  "claim_scope": "Written mathematical arguments and exact computational checks; no full solution, no new-priority claim, no Lean verification of this checkpoint."
+}

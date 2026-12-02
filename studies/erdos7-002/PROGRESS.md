@@ -44,14 +44,26 @@ assignments, with no ordering or independence assumption on the labels.
    t_q in [1/q,1]. The second domain initially relaxes the prime-power data.
    Check whether its minimizing corner is a limit of actual finite systems.
 
-The gap at this checkpoint is a proof and exact evaluation for both
-objectives, followed by the complete five-prime mixed-event calculation.
-An all-pairs subtraction would fail at three simultaneous hits, where
+An all-pairs subtraction fails at three simultaneous hits, where
 three pair credits exceed the excess multiplicity two.
 
-Next executable command, from the repository root, to inspect the imported
-scalar activities used for the density comparison
+## Derivation and generation
+
+The pointwise forest bound gives 8/1001. In the exact partition, the excess
+in a fiber is the mean number of private hits less one plus the probability
+of no hit. Its monotonicity and the complementary ternary masses reduce the
+calculation to 32 endpoint values. Their minimum is 10/1001. A sequence
+of finite normalized families realizes the infimum in the limit. The
+complete sum of the mixed caps is 566/495, so the corrected conditional
+gap is −6011/45045. The local optimum cannot close this deficit by itself.
+[Derivation](PROOF.md)
+
+The certificate was generated with Python exact fractions. Its SHA-256 is
+`cf07cc539d38672c2cbe59bbd6bcb82e3ffba89ce929ce7534f8bc66a750819d`.
+The outstanding checks are an independently implemented point count, a
+forest exhaustion, a finite witness replay, and a scope and source review.
+Next executable command, from the repository root, checks regeneration
 
 ```sh
-rg -n 'weight|alpha|union' studies/erdos7-001/computation/support_shearer.py
+python3 studies/erdos7-002/generate_certificate.py | cmp - studies/erdos7-002/certificate.json
 ```

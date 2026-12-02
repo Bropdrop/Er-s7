@@ -1,0 +1,369 @@
+{
+  "schema": "erdos7-002/four-classes-v1",
+  "moduli": [
+    15,
+    21,
+    33,
+    39
+  ],
+  "residue_one_masses": [
+    "1/3",
+    "2/3"
+  ],
+  "rows": [
+    {
+      "labels": "1111",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          33
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "311/15015",
+      "partition_excess": [
+        "431/15015",
+        "862/15015"
+      ]
+    },
+    {
+      "labels": "1112",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          33
+        ]
+      ],
+      "forest_credit": "6/385",
+      "partition_excess": [
+        "2/105",
+        "4/105"
+      ]
+    },
+    {
+      "labels": "1121",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "4/273",
+      "partition_excess": [
+        "8/455",
+        "16/455"
+      ]
+    },
+    {
+      "labels": "1122",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          33,
+          39
+        ]
+      ],
+      "forest_credit": "178/15015",
+      "partition_excess": [
+        "71/5005",
+        "107/5005"
+      ]
+    },
+    {
+      "labels": "1211",
+      "forest_edges": [
+        [
+          15,
+          33
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "8/715",
+      "partition_excess": [
+        "28/2145",
+        "56/2145"
+      ]
+    },
+    {
+      "labels": "1212",
+      "forest_edges": [
+        [
+          15,
+          33
+        ],
+        [
+          21,
+          39
+        ]
+      ],
+      "forest_credit": "146/15015",
+      "partition_excess": [
+        "67/5005",
+        "79/5005"
+      ]
+    },
+    {
+      "labels": "1221",
+      "forest_edges": [
+        [
+          15,
+          39
+        ],
+        [
+          21,
+          33
+        ]
+      ],
+      "forest_credit": "142/15015",
+      "partition_excess": [
+        "69/5005",
+        "73/5005"
+      ]
+    },
+    {
+      "labels": "1222",
+      "forest_edges": [
+        [
+          21,
+          33
+        ],
+        [
+          21,
+          39
+        ]
+      ],
+      "forest_credit": "8/1001",
+      "partition_excess": [
+        "20/1001",
+        "10/1001"
+      ]
+    },
+    {
+      "labels": "2111",
+      "forest_edges": [
+        [
+          21,
+          33
+        ],
+        [
+          21,
+          39
+        ]
+      ],
+      "forest_credit": "8/1001",
+      "partition_excess": [
+        "10/1001",
+        "20/1001"
+      ]
+    },
+    {
+      "labels": "2112",
+      "forest_edges": [
+        [
+          21,
+          33
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "142/15015",
+      "partition_excess": [
+        "73/5005",
+        "69/5005"
+      ]
+    },
+    {
+      "labels": "2121",
+      "forest_edges": [
+        [
+          21,
+          39
+        ],
+        [
+          15,
+          33
+        ]
+      ],
+      "forest_credit": "146/15015",
+      "partition_excess": [
+        "79/5005",
+        "67/5005"
+      ]
+    },
+    {
+      "labels": "2122",
+      "forest_edges": [
+        [
+          15,
+          33
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "8/715",
+      "partition_excess": [
+        "56/2145",
+        "28/2145"
+      ]
+    },
+    {
+      "labels": "2211",
+      "forest_edges": [
+        [
+          33,
+          39
+        ],
+        [
+          15,
+          21
+        ]
+      ],
+      "forest_credit": "178/15015",
+      "partition_excess": [
+        "107/5005",
+        "71/5005"
+      ]
+    },
+    {
+      "labels": "2212",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "4/273",
+      "partition_excess": [
+        "16/455",
+        "8/455"
+      ]
+    },
+    {
+      "labels": "2221",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          33
+        ]
+      ],
+      "forest_credit": "6/385",
+      "partition_excess": [
+        "4/105",
+        "2/105"
+      ]
+    },
+    {
+      "labels": "2222",
+      "forest_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          33
+        ],
+        [
+          15,
+          39
+        ]
+      ],
+      "forest_credit": "311/15015",
+      "partition_excess": [
+        "862/15015",
+        "431/15015"
+      ]
+    }
+  ],
+  "forest_minimum": "8/1001",
+  "partition_minimum": "10/1001",
+  "sharpness_witness": {
+    "mixed_classes": [
+      [
+        15,
+        11
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        39,
+        1
+      ]
+    ],
+    "finite_examples": [
+      {
+        "height": 1,
+        "excess": "3/160"
+      },
+      {
+        "height": 2,
+        "excess": "42696/3463475"
+      },
+      {
+        "height": 3,
+        "excess": "14823665/1380105584"
+      },
+      {
+        "height": 4,
+        "excess": "96591844328/9434360500839"
+      }
+    ]
+  },
+  "density": {
+    "prime_support": [
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "mixed_sum_upper": "566/495",
+    "pure_survival_lower": "33/128",
+    "conditional_gaps": {
+      "uncorrected": "-71/495",
+      "isolated": "-482/3465",
+      "forest": "-6101/45045",
+      "partition": "-6011/45045"
+    },
+    "unconditional_lower": "0"
+  }
+}

@@ -153,10 +153,17 @@ The new checker verified the 34 palettes on 4,096 profiles and eight
 rejected controls, and counted ordinary congruences in two terminal
 heights. The certificate and new replay SHA-256 digests are
 `12c53522a3602b88f1e0d6f68cd00dc09931bfde0202410a34dd9b97689b42cb`
-and `74f488269fb06436cc3958cb6b731d63d0c55fcae12190a63d393d46b0185165`.
+and `a33fd42303d1e14e17519c059b194757630277668ae128ea5987a479acff7ae2`.
 The earlier study-002 overlap and lifting replays reproduced their
 tracked JSON byte-for-byte. [New replay](prime29/replay.json) ·
 [Source replay](prime29/source_replay.json) · [Review](REVIEW.md#stage-29-review)
+
+The loss is also the exact worst case over dependent, sequentially
+capped old kernels in this aligned model. Reverse integration of the
+single-root cylinder tails proves domination for the saturation
+indicator while keeping live mass unnormalized. The product example
+attains the bound. Mixed deletions specific to a covering family could
+improve it. [Kernel proof](prime29/PROOF.md#4-exact-terminal-loss-with-the-preceding-auxiliary-law-fixed)
 
 The remaining research step is to propagate the joint first- and
 third-prefix matches through the earlier mixed deletions, with the same

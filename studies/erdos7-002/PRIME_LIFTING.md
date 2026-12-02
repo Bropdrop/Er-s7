@@ -68,3 +68,11 @@ The matching table is an exact certificate for the five-prime calculation. The c
 ```sh
 python3 studies/erdos7-002/check_lifting.py
 ```
+
+The stage-29 experiment has now been completed. One assignment of actual
+residues can fully block every fiber with first-digit matches at two old
+primes or one match through depth three on the cell $23\bmod135$. Under the
+fixed auxiliary history law, the least charge from that cell alone
+exceeds the old reserve by $0.085355093638\ldots$ in 135-cell units.
+The next missing estimate concerns the joint mass of those profiles
+after earlier mixed deletions. [Proof and finite survivor benchmark](prime29/PROOF.md)

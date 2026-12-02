@@ -243,6 +243,32 @@ constraints. The paper's domination for increasing convex costs does
 not authorize substituting this product law into a nonconvex saturation
 indicator.
 
+**Sharp comparison for dependent capped histories.** The same optimum
+holds if the adversary can choose a sequence of earlier kernels in place
+of that product law. Start with mass one on the anchor and expose the
+six coordinates in order. At each history suppose the next live
+transition is a subprobability kernel of density at most $C_i$ relative
+to uniform measure modulo $p_i^{h_i}$. It may depend on all previous
+digits and delete mass using the current old classes. Mass is never
+renormalized after a deletion. Fix the roots before sampling.
+
+For every nonnegative coordinatewise increasing function $f$ of the six
+matching depths, its integral against the resulting absolute live
+measure is at most $\mathbb E f(\min(J_1,h_1),\ldots,\min(J_6,h_6))$
+under the independent auxiliary law. To prove this, freeze a history
+before the last coordinate. Each event $j_i\ge k$ specifies **one**
+cylinder, so its transition mass is at most $C_i/p_i^k$. Write the
+one-coordinate function as its value at zero plus the sum of successive
+increments times $\mathbf1_{j_i\ge k}$. All coefficients are nonnegative,
+and the kernel has mass at most one. Integrating term by term gives the
+auxiliary expectation as an upper bound. This expectation is still
+increasing in the earlier depths. Reverse induction proves the claim,
+including when the initial anchor contains further previously exposed
+digits. Here the nested cylinders justify stochastic domination for the
+nonconvex indicator $\mathbf1_{M\ge4}$. General families with unrelated
+roots per modulus have additional indicator variables and require a
+different proof.
+
 If $h$ is the union fraction (pure and mixed) in a fiber, and a normalized
 kernel has density at most $K$ relative to uniform new digits, vanishing
 on pure classes, its least possible mixed loss is
@@ -264,8 +290,11 @@ $$
  \tag{3}
 $$
 
-Theorem 1 supplies a single assignment attaining all saturated fibers,
-and the same cap 7 gives the matching upper bound for every assignment.
+Theorem 1 and the explicit product kernels supply a single assignment
+attaining all saturated fibers. For every permitted sequence of old
+kernels, cap 7 bounds the loss by the saturation indicator, whose
+absolute integral obeys the preceding domination. These give both
+directions of the optimum even over dependent capped histories.
 When all $h_i\ge3$ this value is
 $218469975967627656/2232756729483655375=0.09784763968\ldots$.
 Even $h_i=1$ for every $i$ gives $0.09585628036\ldots$. By comparison,
@@ -276,7 +305,8 @@ fixed reserve accounting remains zero. Exact fractions are in the
 [replay](replay.json). A theorem closing the ledger would have to reduce
 earlier charges, exclude the aligned histories by proving a bound on
 their live mass, or change the comparison. Equation (3) is an obstruction
-for this fixed law. The source's all-cap figure concerns the original
+both for the fixed law and for the relaxation allowing any old kernels
+subject to those caps and pure avoidance. The source's all-cap figure concerns the original
 functional only.
 
 ## 5. A bound for the full inventory under ordinary uniform measure

@@ -172,6 +172,28 @@ def check_capped_realizations(caps):
     return checked
 
 
+def dependent_capped_histories(caps, auxiliary_high):
+    # Height one. Once a previous digit matches, use the uniform unit kernel.
+    # At the last transition retain only paths with at least two matches.
+    live = F(0)
+    for history in product((0, 1), repeat=6):
+        weight = F(1)
+        matches = 0
+        for hit, p, cap in zip(history, PRIMES, caps):
+            root_prob = F(1, p - 1) if matches else cap / p
+            other_unit_prob = (1 - root_prob) / (p - 2)
+            require(0 <= root_prob <= cap / p and 0 <= other_unit_prob <= cap / p,
+                    "conditional atom exceeds cap")
+            weight *= root_prob if hit else (1 - root_prob)
+            matches += hit
+        if matches >= 2:
+            live += weight
+    require(0 < live < auxiliary_high < 1, "absolute capped comparison")
+    return {"absolute_saturated_and_live_mass": str(live),
+            "independent_upper": str(auxiliary_high),
+            "saturated_probability_after_renormalization": str(live / live)}
+
+
 def actual_mixed77():
     # Exhaust the last four unit coordinates. For each surviving first pair,
     # accumulate its exact counts from that histogram.
@@ -236,6 +258,7 @@ def check_numbers(cert, source):
             "the claimed deficit does not follow")
     return {"claims": {k: str(v) for k, v in sorted(claims.items())},
             "finite_pure_avoiding_capped_laws": check_capped_realizations(caps),
+            "dependent_capped_histories": dependent_capped_histories(caps, claims["auxiliary_h1"]),
             "source_remaining_135_units": str(remaining),
             "original_hinge_minimum": str(hinge[16]),
             "one_cell_deficit_135_units": str(deficit), "deficit_divided_by_135": str(deficit / 135)}

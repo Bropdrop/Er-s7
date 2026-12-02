@@ -42,7 +42,8 @@ assignments, with no ordering or independence assumption on the labels.
    probability. Use the product measure with mass s in [1/3,2/3] for label
    1, complementary mass for label 2, and independent private residue masses
    t_q in [1/q,1]. The second domain initially relaxes the prime-power data.
-   Check whether its minimizing corner is a limit of actual finite systems.
+   The question was whether its minimizing corner is a limit of actual
+   finite systems.
 
 An all-pairs subtraction fails at three simultaneous hits, where
 three pair credits exceed the excess multiplicity two.
@@ -60,6 +61,7 @@ gap is −6011/45045. The local optimum cannot close this deficit by itself.
 
 The certificate was generated with Python exact fractions. Its SHA-256 is
 `cf07cc539d38672c2cbe59bbd6bcb82e3ffba89ce929ce7534f8bc66a750819d`.
+
 ## Independent checks
 
 The generation command reproduced the certificate byte-for-byte. The
@@ -70,8 +72,22 @@ support caps. Eight altered certificates were rejected for the expected
 reasons. The replay also compared the saved baseline reports, without
 rerunning the imported searches. [Replay record](results/replay.json)
 
-The remaining delivery work is a source and scope review and a clean
-checkout replay. Next executable command, from the repository root
+The full replay at code milestone `3527f5b` reproduced the recorded JSON
+byte-for-byte in a clean clone. The imported Git tree is still
+`13e0cf55f3829212382ddae4cdeb307def488dd9`. The source review located the
+1987 five-prime exclusion and its forest inequality. Further mixed
+conditioning failed an explicit check at modulus 77. Proof status is
+ordinary mathematics and exact computation. [Review](REVIEW.md) ·
+[Result](RESULT.md)
+
+The remaining mathematical gap for this comparison is a further
+conditional saving strictly greater than 6011/45045 for a positive
+uniform lower bound. One next question is how much of the scalar sum can
+be realized by other mixed moduli at the same pure-deletion pattern.
+The full Erdős problem allows arbitrary prime support.
+
+Next executable command, from the repository root, to reproduce the
+certificate and all rejection checks
 
 ```sh
 python3 studies/erdos7-002/replay.py

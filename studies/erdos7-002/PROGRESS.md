@@ -80,15 +80,30 @@ conditioning failed an explicit check at modulus 77. Proof status is
 ordinary mathematics and exact computation. [Review](REVIEW.md) ·
 [Result](RESULT.md)
 
-The remaining mathematical gap for this comparison is a further
-conditional saving strictly greater than 6011/45045 for a positive
-uniform lower bound. One next question is how much of the scalar sum can
-be realized by other mixed moduli at the same pure-deletion pattern.
-The full Erdős problem allows arbitrary prime support.
+## Five-prime follow-up and open lifting step
 
-Next executable command, from the repository root, to reproduce the
-certificate and all rejection checks
+Projecting the $3q^b$ classes to $q^b$ produces a different survivor
+rectangle of density at least 1/9. On it the recalculated sum of mixed
+caps is 65/64. Four matched pairs reduce the union upper bound to
+639/640, giving ordinary uncovered density at least 1/5760. The
+6011/45045 deficit still describes the earlier four-class comparison.
+[Proof and exact matching](PRIME_LIFTING.md)
+
+For the period-945 witness, above 2 modulo 35 the naive compatible-class
+sum was 34/27. Merging nested and repeated cells leaves 13 and 22 modulo
+27 available. The exact lift counts agree with direct enumeration on all
+23 old survivors and sum to 191. [Replay](results/lifting_replay.json)
+
+The unresolved step is to control which old survivors a new modulus can
+hit, and the $p$-power cells it can block there, while retaining enough
+control for the next prime. The proposed test case adjoins $29^e$ to the
+first eight odd primes. A result on that one block would need a proof of
+propagation to arbitrary prime support.
+
+Next executable commands, from the repository root, to reproduce both
+comparisons
 
 ```sh
 python3 studies/erdos7-002/replay.py
+python3 studies/erdos7-002/check_lifting.py
 ```

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "projection": {
+    "support_count": 26,
+    "sum_before_matching": "65/64",
+    "products_saved": [
+      "1/192",
+      "1/192",
+      "1/192",
+      "1/640"
+    ],
+    "matched_union_upper": "639/640",
+    "box_density_lower": "1/9",
+    "uncovered_density_lower": "1/5760"
+  },
+  "lifting": {
+    "base_period": 35,
+    "prime_power": 27,
+    "base_survivors": 23,
+    "uncovered_in_period": 191,
+    "fibers_with_raw_sum_at_least_one": {
+      "2": {
+        "summed_mass_before_merging": "34/27",
+        "surviving_residues_mod_27": [
+          13,
+          22
+        ]
+      },
+      "12": {
+        "summed_mass_before_merging": "28/27",
+        "surviving_residues_mod_27": [
+          13,
+          22
+        ]
+      }
+    }
+  }
+}

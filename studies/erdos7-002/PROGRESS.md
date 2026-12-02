@@ -60,10 +60,19 @@ gap is −6011/45045. The local optimum cannot close this deficit by itself.
 
 The certificate was generated with Python exact fractions. Its SHA-256 is
 `cf07cc539d38672c2cbe59bbd6bcb82e3ffba89ce929ce7534f8bc66a750819d`.
-The outstanding checks are an independently implemented point count, a
-forest exhaustion, a finite witness replay, and a scope and source review.
-Next executable command, from the repository root, checks regeneration
+## Independent checks
+
+The generation command reproduced the certificate byte-for-byte. The
+standalone checker tested all 64 edge sets on all possible active subsets,
+counted 15,015 CRT atoms at each of the 32 endpoints, reconstructed the
+finite sharpness examples at heights 1 through 4, and summed all 26 mixed
+support caps. Eight altered certificates were rejected for the expected
+reasons. The replay also compared the saved baseline reports, without
+rerunning the imported searches. [Replay record](results/replay.json)
+
+The remaining delivery work is a source and scope review and a clean
+checkout replay. Next executable command, from the repository root
 
 ```sh
-python3 studies/erdos7-002/generate_certificate.py | cmp - studies/erdos7-002/certificate.json
+python3 studies/erdos7-002/replay.py
 ```

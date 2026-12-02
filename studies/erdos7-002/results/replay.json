@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "saved_baseline_comparison": {
+    "mathematical_outputs_match": true,
+    "archived_python": "3.12.16",
+    "replay_python": "3.12.14",
+    "ignored_elapsed_fields": 4
+  },
+  "regenerated_bytes_identical": true,
+  "certificate_sha256": "cf07cc539d38672c2cbe59bbd6bcb82e3ffba89ce929ce7534f8bc66a750819d",
+  "independent_checker": {
+    "status": "PASS",
+    "forest_minimum": "8/1001",
+    "partition_minimum": "10/1001",
+    "gain_over_isolated": "17/3003",
+    "assignments": {
+      "label_assignments": 16,
+      "edge_subsets_examined": 64,
+      "forests_valid_on_all_active_sets": 38,
+      "endpoint_counts": 32,
+      "equally_weighted_atoms_per_endpoint": 15015
+    },
+    "witness": {
+      "finite_witness_heights": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "direct_period": 15015,
+      "direct_survivors": 5760,
+      "direct_witness_excess": "3/160"
+    },
+    "density": {
+      "mixed_supports_summed": 26,
+      "mixed_sum_upper": "566/495",
+      "pure_survival_lower": "33/128",
+      "conditional_gap": "-6011/45045",
+      "unconditional_lower": "0"
+    }
+  },
+  "rejected_controls": {
+    "missing assignment": "INVALID missing or repeated label assignment",
+    "triangle": "INVALID 1111 cycle fails pointwise inequality",
+    "incompatible labels": "INVALID 1222 incompatible edge",
+    "suboptimal forest": "INVALID 1222 suboptimal forest",
+    "wrong nonminimal endpoint": "INVALID 1111 incorrect endpoint count",
+    "inflated sharp constant": "INVALID incorrect partition minimum",
+    "wrong finite example": "INVALID incorrect finite witness at height 2",
+    "understated mixed capacity": "INVALID wrong sum of mixed caps"
+  }
+}

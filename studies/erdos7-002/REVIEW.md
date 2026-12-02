@@ -53,3 +53,32 @@ The newly checked statement relative to study 001 is the sharp $10/1001$ local e
 ## Follow-up review
 
 The projected five-prime calculation rebuilds a product set after enlarging every $3q^b$ class to a single-coordinate class. Each matched pair uses disjoint coordinates, and each support group occurs in at most one pair. The union function $u+v-uv$ is monotone in both actual probabilities, which justifies inserting the two upper caps. Separate enumeration of all 26 supports reproduced the closed-form sum $65/64$ and the paired upper bound $639/640$. For the prime-power lifting identity, direct enumeration of the archived witness matched the count in every fiber modulo 35, including two where the simple sum of blocked fractions exceeded one. These checks establish the finite calculations. The $29^e$ extension and the unrestricted induction remain research targets. [Follow-up proof](PRIME_LIFTING.md) · [Recorded checks](results/lifting_replay.json)
+
+## Stage-29 review
+
+**2026-12-02.** The witness generator and standalone checker were written in this session. The checker imports no generator or upstream code. The ordinary proof, independent algorithms, and clean replay have separate roles. No human reviewed this extension and no Lean build, axiom audit, or independent formal replay was performed for it.
+
+| Scope or failure mode | Evidence |
+|---|---|
+| Could the 29-residue depend on the sampled history? | Every row names eight actual moduli via its anchor divisors. One prefix rule sets their residues at every depth. The checker unions the rows available in each of all 4,096 profiles. A chain or a pair covers the whole first level in all 4,083 high profiles. |
+| Can different depths collide at low load? | The continuation digit is absent from the 13 low profiles. Direct integer counts through height 3 check the finite cases. The proof compares the first differing digit at arbitrary depths. |
+| Does CRT yield ordinary numerical classes? | Direct enumeration at old period $135\cdot7\cdot11$ tests all 2,233 and 64,757 lifts of the anchor cell at terminal heights 1 and 2. The old residues in the other four coordinates are fixed away from their roots on this slice. |
+| Does the calculation survive conditioning on mixed classes? | Root averaging in Theorem 2 keeps each old history fixed and applies to any old law. Replacing joint probabilities by marginals fails in an explicit six-coordinate control. A separate enumeration retains all 4,485,888 surviving unit histories after the old $1\bmod77$ deletion. |
+| Can the auxiliary run law respect the caps and the pure deletions? | A finite product of explicit densities realizes the required tails. The checker counts 18 pure-avoiding coordinate laws through height 3. Neither the construction nor the source identifies this product as the actual A1 live law. |
+| What happens to all other moduli? | Proposition 3 sums every exponent vector, including all deeper 3- and 5-prefixes. It keeps $U$ inside the integral. A separate finite nonaligned family checks the first moment exactly and compares the density bound with direct counts. |
+| Could an invalid certificate pass? | Eight deliberate changes were rejected for their expected reasons. A permutation of two mixed anchor labels was accepted, showing the checker also recognizes an alternative valid witness. |
+
+Schroeder's author preprint v1.0.1 supplies the A1 state, the convex comparison, its one-cell minimum and its separate all-cap obstruction. Its rank-ten research note already singles out alignment at 23, and suggests retaining projections at prime 11. The present experiment determines simultaneous attainability by actual 29-power cylinders, its minimax consequence, and the ordinary-density estimate under the stated restricted supports. We make no claim of historical priority or improved prime rank. [Author's preprint, §10](https://michaelschroeder.ai/research/NinePrimeSupport/nine_prime_support_zenodo_v1.0.1.pdf#page=23) · [Versioned source and diagnostic](https://doi.org/10.5281/zenodo.22759614) · [Erdős problem 7](https://www.erdosproblems.com/7)
+
+The source replay used CPython 3.12.14 and GNU C++ 14.2.0. The wrapper verifies the archive SHA-256, runs the original §10 diagnostic in a temporary extraction, compares the two regenerated fixed-cap/candidate reports and all 14 acceptance reports with their archived bytes, and exports the exact inputs used here. The stage-29 replay needs only the Python standard library. To reproduce both from the repository root, use
+
+```sh
+python3 -I studies/erdos7-002/prime29/replay.py
+stage29_tmp=$(mktemp -d)
+curl -fL -A research-reference-check/1.0 -o "$stage29_tmp/source.zip" \
+  https://michaelschroeder.ai/research/NinePrimeSupport/nine-prime-support-1.0.1.zip
+python3 -I studies/erdos7-002/prime29/replay_source.py "$stage29_tmp/source.zip" > "$stage29_tmp/receipt.json"
+cmp "$stage29_tmp/receipt.json" studies/erdos7-002/prime29/source_replay.json
+```
+
+[Generator](prime29/generate.py) · [Independent checker](prime29/check.py) · [Source replay wrapper](prime29/replay_source.py) · [Exact reports](prime29/replay.json)

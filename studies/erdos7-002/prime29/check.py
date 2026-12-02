@@ -158,6 +158,8 @@ def check_capped_realizations(caps):
             for j in range(2, height + 1):
                 r = 2 + sum((p - 1) * p**i for i in range(1, j - 1))
                 forbidden.update(range(r, period, p**j))
+            require(len(forbidden) == sum(period // p**j for j in range(1, height + 1)),
+                    "overlapping old pure powers")
             root = set(range(1, period, p))
             remainder = period - len(forbidden) - len(root)
             density = (period - cap * len(root)) / remainder

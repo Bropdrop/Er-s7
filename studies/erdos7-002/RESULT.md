@@ -32,3 +32,25 @@ The imported manifest and all 29 listed files passed checksum verification. The 
 **Remaining gap.** A positive uniform density bound by this comparison requires a joint saving greater than $6011/45045$ beyond the proved four-class credit, through other mixed events or smaller simultaneous probability caps. Larger prime supports and further mixed conditioning require separate estimates. The existence of a finite covering by distinct odd moduli greater than one remains open.
 
 **Follow-up.** A different product set, obtained by projecting every $3q^b$ class to its $q^b$ coordinate, gives ordinary uncovered density at least $1/5760$ on this five-prime block. Four matched pairs of disjoint supports suffice. The follow-up also gives an exact count of lifts through a new prime power and identifies the estimate needed to iterate it. [Proof, matching certificate and research direction](PRIME_LIFTING.md) · [Checked arithmetic](results/lifting_replay.json)
+
+## Adjoining 29 to the first eight odd primes
+
+**Enforcing one residue choice per modulus still exhausts the fixed A1 reserve.** On $23\bmod135$, consider moduli $29^a g\prod p_i^{d_i}$ with $g\mid135$ and $p_i=7,11,13,17,19,23$. Align their old projections at a designated root for each $p_i$. If an old history matches the roots to depths $j_i$, put $M=\prod_i(1+j_i)$. One explicit assignment to these distinct numerical moduli blocks the fraction $\min\{1,8M(1-29^{-H})/28\}$ of the $29^H$ lifts in **every** old fiber. This attains the counting upper bound for all finite exponent heights. Every fiber with $M\ge4$ is completely blocked. [Proof and explicit digit assignment](prime29/PROOF.md#1-the-actual-congruences-and-their-optimum) · [Certificate](prime29/certificate.json)
+
+| A1 accounting with the six old caps fixed | 135-cell units |
+|---|---:|
+| Remaining reserve before 29 | $0.012492546045\ldots$ |
+| Exact one-cell loss after optimizing the new cap under the auxiliary history law, old heights at least 3 | $218469975967627656/2232756729483655375=0.097847639683\ldots$ |
+| Remaining deficit from this cell alone | $0.085355093638\ldots$ |
+
+This calculation leaves a zero uncovered-density guarantee for that comparison. It tests a fixed auxiliary law which can be realized by capped, pure-avoiding old coordinate distributions. The actual process also deletes mixed classes. In an explicit finite example with the old $1\bmod77$ class deleted, the shared assignment can fully block exactly $1945/22656$ of 4,485,888 old survivors in the worst case. At height one the exact fraction of their lifts left uncovered is $373963/657024$. [Mixed-family benchmark and measure hypotheses](prime29/PROOF.md#2-what-can-be-forced-on-actual-old-survivors) · [Exact replay](prime29/replay.json)
+
+For **arbitrary** projected residues and **all** divisors ending at 29 on these nine primes, let $s$ be the ordinary fraction of old histories surviving on $23\bmod135$. The ordinary uncovered density conditional on that cell is at least $\frac57(s-348359/819200)_+$. The earlier comparison supplies no value of $s$ sufficient to make this bound positive. The next missing input is a joint bound on the old survivors that match two roots to depth one or one root to depth three. Excluding support on nine primes, and the general Erdős problem, remain open in this work. [Full-inventory bound](prime29/PROOF.md#5-a-bound-for-the-full-inventory-under-ordinary-uniform-measure)
+
+Run the stage-29 replay from the repository root with
+
+```sh
+python3 -I studies/erdos7-002/prime29/replay.py
+```
+
+The upstream v1.0.1 diagnostic reproduced all 16 reports. The stage-29 checker tests 4,096 truncated profiles, checks numerical CRT classes and corrupted witnesses, and uses exact integer and rational arithmetic. This research has a written proof and a computational replay. It has no Lean formalization or independent human review. [Source replay](prime29/source_replay.json) · [Checker](prime29/check.py) · [Review and reproduction](REVIEW.md#stage-29-review)

@@ -165,6 +165,10 @@ indicator while keeping live mass unnormalized. The product example
 attains the bound. Mixed deletions specific to a covering family could
 improve it. [Kernel proof](prime29/PROOF.md#4-exact-terminal-loss-with-the-preceding-auxiliary-law-fixed)
 
+A fresh GitHub clone of `4f2a555` reproduced all three study-002 replay
+reports byte-for-byte. The independent upstream replay receipt also
+matched, and the imported study has its original Git tree. [Clean replay record](REVIEW.md#stage-29-review)
+
 The remaining research step is to propagate the joint first- and
 third-prefix matches through the earlier mixed deletions, with the same
 kernel and absolute-mass units used to pay the earlier charges. The

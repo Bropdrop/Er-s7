@@ -83,3 +83,5 @@ cmp "$stage29_tmp/receipt.json" studies/erdos7-002/prime29/source_replay.json
 ```
 
 [Generator](prime29/generate.py) · [Independent checker](prime29/check.py) · [Source replay wrapper](prime29/replay_source.py) · [Exact reports](prime29/replay.json)
+
+A fresh GitHub clone at `4f2a555a1d1a1097b3732e19745fe2f3246fedd7` ran the stage-29, four-class and lifting replays under `python3 -I`. All three reports matched their committed bytes and the working tree was clean. The source diagnostic had also run in a fresh clone at `33dd8c09970d22328dc2d13f4317e0714f3a26ec` with a separately downloaded archive. Its output SHA-256 was `308f1ba808cd3374c2042a1e1a513a11134356f64352f02e61844eff63c79b22`. The wrapper and receipt were byte-identical at the later commit. Comparing against the original base showed the imported study tree still at `13e0cf55f3829212382ddae4cdeb307def488dd9`.

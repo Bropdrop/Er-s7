@@ -107,3 +107,24 @@ comparisons
 python3 studies/erdos7-002/replay.py
 python3 studies/erdos7-002/check_lifting.py
 ```
+
+## Testing the stage at 29
+
+The experiment starts at `1c196e1`. Schroeder's v1.0.1 source archive has
+SHA-256 `9e674cf1665695945dc4d6d269ec27ad1567e9c5c236c2708b451de2a2a5196c`.
+At the terminal state A1, projection 14, its fixed-cap calculation reproduced
+the reserve $135/4$, the six old charges and the one-cell minimum
+$2180671/9302400$. Their remaining reserve is $0.012492546045\ldots$ in
+135-cell units. Comparison charges are upper estimates for an old deletion
+process. Their sum does not specify the distribution of its live histories.
+[Source archive](https://doi.org/10.5281/zenodo.22759614)
+
+The test fixes the actual anchor cell $23\bmod135$ and one old residue
+at each of $7,11,13,17,19,23$. Include each numerical modulus
+$29^a g\prod_i p_i^{d_i}$ once, with $g\mid135$. All its projections
+are fixed before observing a history. The optimization asks for the
+largest fraction of the new coordinate these shared residues can cover
+simultaneously in every old fiber. An exact assignment must work for
+every finite choice of exponent heights. A further test uses ordinary
+uniform measure on the entire cell to bound the loss for arbitrary
+projections and the full nine-prime divisor inventory.
